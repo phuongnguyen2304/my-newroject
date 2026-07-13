@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hệ thống đặt vé SkyWay</title>
+</head>
+
+<body>
+
+<h1>Hệ thống đặt vé máy bay SkyWay</h1>
+
+<hr>
+
+<form action="/booking" method="post">
+    <fieldset>
+        <legend>Thông tin khách hàng</legend>
+        <p>
+            <label for="fullname">Họ và tên:</label><br>
+            <input type="text" id="fullname" name="fullname" placeholder="Nhập họ và tên" required>
+        </p>
+        <p>
+            <label for="phone">Số điện thoại:</label><br>
+            <input type="tel" id="phone" name="phone" placeholder="09xxxxxxxx" required>
+        </p>
+        <p>
+            <label for="email">Email:</label><br>
+            <input type="email"  id="email" name="email" placeholder="example@gmail.com" required>
+        </p>
+
+        <p>
+            <label>Giới tính:</label><br>
+            <input type="radio" id="male"  name="gender" value="Nam" required>
+            <label for="male">Nam</label>
+
+            <input type="radio" id="female" name="gender"  value="Nữ">
+            <label for="female">Nữ</label>
+
+            <input type="radio" id="other" name="gender" value="Khác">
+            <label for="other">Khác</label>
+        </p>
+
+        <p>
+            <label for="flightDate">Ngày bay:</label><br>
+            <input type="date" id="flightDate"  name="flightDate" required>
+        </p>
+
+        <p>
+            <label for="flight">Chuyến bay:</label><br>
+            <select id="flight" name="flight" required>
+                <option value="">-- Chọn chuyến bay --</option>
+                <option>VN123 - Hà Nội → TP.HCM</option>
+                <option>VN256 - Hà Nội → Singapore</option>
+                <option>VJ456 - Hà Nội → Đà Nẵng</option>
+                <option>QH789 - Hà Nội → Bangkok</option>
+                <option>VN890 - Hà Nội → Tokyo</option>
+            </select>
+        </p>
+        <p>
+            <label for="seatClass">Hạng ghế:</label><br>
+
+            <select id="seatClass"  name="seatClass" required>
+                <option value="">-- Chọn hạng ghế --</option>
+                <option>Phổ thông</option>
+                <option>Thương gia</option>
+                <option>Hạng nhất</option>
+            </select>
+        </p>
+
+        <p>
+            <label for="note">Ghi chú:</label><br>
+
+            <textarea id="note" name="note" rows="4"  cols="40" placeholder="Yêu cầu đặc biệt (nếu có)"></textarea>
+        </p>
+
+        <button type="submit">Đặt vé</button>
+        <button type="reset">Làm lại</button>
+
+    </fieldset>
+
+</form>
+
+<br>
+<hr>
+<br>
+
+<h2>Lịch bay hôm nay</h2>
+
+<table border="1">
+
+    <thead>
+    <tr>
+        <th>Mã chuyến</th>
+        <th>Hành trình</th>
+        <th>Giờ bay</th>
+        <th>Tình trạng</th>
+    </tr>
+    </thead>
+
+    <tbody>
+
+    <tr>
+        <td>VN123</td>
+        <td>Hà Nội → TP.HCM</td>
+        <td rowspan="2">08:00</td>
+        <td>Đúng giờ</td>
+    </tr>
+
+    <tr>
+        <td>VN125</td>
+        <td>Hà Nội → Hải Phòng</td>
+        <td>Đúng giờ</td>
+    </tr>
+
+    <tr>
+        <td>VJ456</td>
+        <td>Hà Nội → Đà Nẵng</td>
+        <td>09:30</td>
+        <td>Đúng giờ</td>
+    </tr>
+
+    <tr>
+        <td>VN256</td>
+        <td>Hà Nội → Singapore</td>
+        <td>12:15</td>
+        <td colspan="2">CHUYẾN BAY ĐÃ HỦY</td>
+    </tr>
+
+    <tr>
+        <td>VN890</td>
+        <td>Hà Nội → Tokyo</td>
+        <td>18:45</td>
+        <td>Đúng giờ</td>
+    </tr>
+
+    </tbody>
+
+    <tfoot>
+    <tr>
+        <td colspan="4">
+            Tổng số chuyến bay hôm nay: 5
+        </td>
+    </tr>
+    </tfoot>
+
+</table>
+
+</body>
+
+</html>
