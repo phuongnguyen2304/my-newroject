@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechTalent - Đăng ký tuyển dụng</title>
+</head>
+
+<body>
+
+<h1>Cổng Đăng Ký Tuyển Dụng TechTalent</h1>
+
+<form action="#" method="POST" enctype="multipart/form-data">
+
+    <fieldset>
+        <legend>Thông tin cá nhân</legend>
+        <p>
+            <label for="fullname">Họ và tên:</label><br>
+            <input  type="text" id="fullname" name="fullname" placeholder="Nhập họ và tên" required>
+        </p>
+        <p>
+            <label for="password">Mật khẩu:</label><br>
+            <input type="password" id="password" name="password" placeholder="Tạo mật khẩu" required>
+        </p>
+        <p>
+            <label for="email">Email:</label><br>
+            <input type = "email" id="email" name="email" placeholder="example@gmail.com"required>
+        </p>
+        <p>
+            Giới tính:
+            <br>
+            <input  type="radio" id="male" name="gender"  value="Nam"  required>
+            <label for="male">Nam</label>
+            <input type="radio" id="female"  name="gender" value="Nữ">
+            <label for="female">Nữ</label>
+        </p>
+        <p>
+            <label for="birthday">Ngày sinh:</label><br>
+
+            <input type="date" id="birthday" name="birthday" required>
+        </p>
+
+    </fieldset>
+    <br>
+    <fieldset>
+
+        <legend>Thông tin chuyên môn</legend>
+
+        <p>
+
+            <label for="position">Vị trí ứng tuyển:</label><br>
+
+            <select id="position" name="position" required>
+
+                <option value="">-- Chọn vị trí --</option>
+
+                <option value="Frontend Developer">
+                    Frontend Developer
+                </option>
+
+                <option value="Backend Developer">
+                    Backend Developer
+                </option>
+
+                <option value="Fullstack Developer">
+                    Fullstack Developer
+                </option>
+
+                <option value="Tester">
+                    Tester
+                </option>
+
+                <option value="Business Analyst">
+                    Business Analyst
+                </option>
+
+            </select>
+
+        </p>
+
+        <p>
+
+            <label for="salary">
+                Mức lương mong muốn (triệu VNĐ):
+            </label>
+
+            <br>
+
+            <input type="range" id="salary" name="salary" min="5" max="50" value="15">
+        </p>
+
+        <p>
+
+            <label for="experience">
+                Kinh nghiệm làm việc:
+            </label>
+
+            <br>
+
+            <textarea
+                    id="experience"
+                    name="experience"
+                    rows="5"
+                    cols="40"
+                    placeholder="Giới thiệu ngắn về kinh nghiệm làm việc..."
+                    required></textarea>
+
+        </p>
+
+        <p>
+
+            <label for="cv">
+                Nộp CV (PDF):
+            </label>
+
+            <br>
+
+            <input
+                    type="file"
+                    id="cv"
+                    name="cv"
+                    accept=".pdf"
+                    required>
+
+        </p>
+
+    </fieldset>
+
+    <br>
+
+    <button type="submit">
+        Gửi Hồ Sơ
+    </button>
+
+    <button type="reset">
+        Nhập Lại
+    </button>
+
+</form>
+
+</body>
+
+</html>
