@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechBugs Hackathon</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f4f4f4;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #0d6efd;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background: #222;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li {
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        main {
+            width: 90%;
+            margin: auto;
+            padding: 20px;
+        }
+
+        section {
+            background: white;
+            padding: 20px;
+            margin-bottom: 25px;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: #0d6efd;
+            margin-bottom: 15px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: center;
+        }
+
+        table,
+        th,
+        td {
+            border: 1px solid gray;
+        }
+
+        th {
+            background: #0d6efd;
+            color: white;
+            padding: 10px;
+        }
+
+        td {
+            padding: 10px;
+        }
+
+        .title {
+            background: orange;
+            font-weight: bold;
+        }
+
+        form {
+            width: 100%;
+        }
+
+        fieldset {
+            margin-bottom: 20px;
+            padding: 15px;
+        }
+
+        legend {
+            font-weight: bold;
+            color: #0d6efd;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+            margin-bottom: 5px;
+        }
+
+        input[type=text],
+        input[type=email] {
+            width: 100%;
+            padding: 10px;
+        }
+
+        textarea {
+            width: 100%;
+            padding: 10px;
+        }
+
+        button {
+            background: #0d6efd;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background: #084298;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<header>
+
+    <h1>TechBugs Hackathon 2026</h1>
+    <p>
+        Landing Page đăng ký cuộc thi lập trình
+    </p>
+
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#home">Trang chủ</a></li>
+        <li><a href="#schedule">Lịch trình</a></li>
+        <li><a href="#register">Đăng ký</a></li>
+    </ul>
+
+</nav>
+
+<main>
+
+    <section id="home">
+
+        <h2>Giới thiệu</h2>
+
+        <p>
+            Hackathon TechBugs là cuộc thi lập trình dành cho sinh viên đam mê công nghệ.
+            Các đội thi sẽ trải qua 2 ngày thi đấu liên tục để xây dựng sản phẩm sáng tạo.
+        </p>
+
+    </section>
+
+    <section id="schedule">
+        <h2>Lịch trình Hackathon</h2>
+        <table>
+            <tr>
+                <th rowspan="2">Thời gian</th>
+                <th colspan="2">Ngày 1</th>
+                <th colspan="2">Ngày 2</th>
+            </tr>
+            <tr>
+                <th>Hoạt động</th>
+                <th>Địa điểm</th>
+                <th>Hoạt động</th>
+                <th>Địa điểm</th>
+            </tr>
+            <tr>
+                <td>08:00</td>
+                <td rowspan="2">Check-in & Khai mạc</td>
+                <td rowspan="2">Hall A</td>
+                <td rowspan="2">Demo sản phẩm</td>
+                <td rowspan="2">Hall B</td>
+            </tr>
+            <tr>
+                <td>09:00</td>
+            </tr>
+            <tr>
+                <td>10:00</td>
+                <td colspan="2" class="title">
+                    Coding Challenge
+                </td>
+                <td colspan="2" class="title">
+                    Chung kết & Trao giải
+                </td>
+            </tr>
+            <tr>
+                <td>13:30</td>
+                <td>Workshop AI</td>
+                <td>Room 101</td>
+                <td>Networking</td>
+                <td>Hall C</td>
+            </tr>
+        </table>
+    </section>
+
+    <section id="register">
+        <h2>Đăng ký đội thi</h2>
+        <form>
+            <fieldset>
+                <legend>Thông tin đội thi</legend>
+                <label for="team">
+                    Tên đội
+                </label>
+                <input type="text" id="team" placeholder="Nhập tên đội" required>
+                <label for="leader">
+                    Trưởng nhóm
+                </label>
+                <input type="text" id="leader" placeholder="Nhập tên trưởng nhóm" required>
+                <label for="email">
+                    Email
+                </label>
+                <input type="email" id="email" placeholder="example@gmail.com" required>
+            </fieldset>
+            <fieldset>
+                <legend>Bảng thi đấu</legend>
+                <label>
+                    <input type="radio" name="division">
+                    Beginner
+                </label>
+                <label>
+                    <input type="radio" name="division">
+                    Advanced
+                </label>
+
+            </fieldset>
+            <fieldset>
+                <legend>Kỹ năng</legend>
+                <label>
+                    <input type="checkbox">
+                    HTML
+                </label>
+                <label>
+                    <input type="checkbox">
+                    CSS
+                </label>
+                <label>
+                    <input type="checkbox">
+                    JavaScript
+                </label>
+                <label>
+                    <input type="checkbox">
+                    React
+                </label>
+
+            </fieldset>
+
+            <fieldset>
+
+                <legend>Giới thiệu dự án</legend>
+                <label for="project">
+                    Mô tả
+                </label>
+                <textarea id="project" rows="5" placeholder="Giới thiệu ý tưởng dự án...">
+
+                </textarea>
+
+            </fieldset>
+
+            <button type="submit">
+                Đăng ký ngay
+            </button>
+
+        </form>
+
+    </section>
+
+</main>
+
+<footer>
+
+    <p>
+        © 2026 TechBugs Hackathon. All Rights Reserved.
+    </p>
+
+</footer>
+
+</body>
+
+</html>
