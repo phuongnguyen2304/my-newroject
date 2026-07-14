@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h2>Market Research Survey</h2>
+<p>Please take a few moments to complete this satisfaction survey.</p>
+<div class="section">
+    <label class="title">What is your age range?</label> <br>
+    <select>
+        <option>18-24</option>
+        <option>25-34</option>
+        <option>35-50</option>
+        <option>50+</option>
+    </select>
+    <div class="section">
+        <label class="title">What is your yearly income range?</label> <br>
+        <select>
+            <option>$0 - $25,000</option>
+            <option>$25,001 - $50,000</option>
+            <option>$50,001 - $100,000</option>
+            <option>$100,000+</option>
+        </select>
+    </div>
+    <div class="section">
+        <label class="title">Gender Identity</label> <br>
+        <input type="radio" id="Male" name="gender" value="Male" required>
+        <label for="Male">Male</label> <br>
+
+        <input type="radio" id="Female" name="gender" value="Female" required>
+        <label for="Female">Female</label> <br>
+
+        <input type="radio" id="Nonbinary" name="gender" value="Nonbinary" required>
+        <label for="Nonbinary">Nonbinary</label> <br>
+
+        <input type="radio" id="Other" name="gender" value="Other" required>
+        <label for="Other">Other</label> <br>
+        <input type="text" id="OtherText" name="OtherText" maxlength="250" placeholder="Maximum of 250 characters.    Currently Used: 0 characters.">
+
+    </div>
+
+    <div class="section">
+        <label class="title">Which of the following products have your purchased in the last 2 months. Please check all that apply.</label> <br>
+        <input type="checkbox" id="Product 1" value="Product 1">
+        <label for="Product 1">Product 1</label> <br>
+
+        <input type="checkbox" id="Product 2" value="Product 2">
+        <label for="Product 2">Product 2</label> <br>
+
+        <input type="checkbox" id="Product 3" value="Product 3">
+        <label for="Product 3">Product 3</label>
+    </div>
+
+    <div class="section">
+        <label class="title">How often would you use our new product?</label><br>
+        <input type="radio" id="Daily" name="product" value="Daily" required>
+        <label for="Daily">Daily</label> <br>
+
+        <input type="radio" id="Weekly" name="product" value="Weekly" required>
+        <label for="Weekly">Weekly</label> <br>
+
+        <input type="radio" id="Monthly" name="product" value="Monthly" required>
+        <label for="Monthly">Monthly</label> <br>
+    </div>
+
+    <div class= "section">
+        <label class="title">What would you pay for the new product?</label> <br>
+        <span>$</span>
+        <input type="text">
+        <span>.</span>
+        <input type="text" style="width:35px;">
+
+    </div>
+
+    <div class="price-label">
+        <span>Dollars</span>
+        <span>Cents</span>
+    </div>
+
+    <div class="section">
+        <label class="title">What features would you like to see in the new product.</label> <br>
+        <textarea></textarea>
+    </div>
+
+    <div class="section">
+        <label class="title">Please rate your level of agreement with the following statements.</label> <br>
+        <table border="1">
+            <thead>
+            <tr>
+                <th></th>
+                <th>Strongly Disagree</th>
+                <th>Disagree</th>
+                <th>Agree</th>
+                <th>Strongly Agree</th>
+            </tr>
+            </thead>
+
+            <tbody>
+            <tr>
+                <td>Our products are priced fairly.</td>
+
+                <td>
+                    <input type="radio" name="price" value="1"><br>
+                    1
+                </td>
+
+                <td>
+                    <input type="radio" name="price" value="2"><br>
+                    2
+                </td>
+
+                <td>
+                    <input type="radio" name="price" value="3"><br>
+                    3
+                </td>
+
+                <td>
+                    <input type="radio" name="price" value="4"><br>
+                    4
+                </td>
+            </tr>
+
+            <tr>
+                <td>Our products are high quality.</td>
+
+                <td>
+                    <input type="radio" name="quality" value="1"><br>
+                    1
+                </td>
+
+                <td>
+                    <input type="radio" name="quality" value="2"><br>
+                    2
+                </td>
+
+                <td>
+                    <input type="radio" name="quality" value="3"><br>
+                    3
+                </td>
+
+                <td>
+                    <input type="radio" name="quality" value="4"><br>
+                    4
+                </td>
+            </tr>
+
+            <tr>
+                <td>You would recommend our product to a friend or coworker.</td>
+
+                <td>
+                    <input type="radio" name="recommend" value="1"><br>
+                    1
+                </td>
+
+                <td>
+                    <input type="radio" name="recommend" value="2"><br>
+                    2
+                </td>
+
+                <td>
+                    <input type="radio" name="recommend" value="3"><br>
+                    3
+                </td>
+
+                <td>
+                    <input type="radio" name="recommend" value="4"><br>
+                    4
+                </td>
+            </tr>
+            </tbody>
+        </table>
+
+    </div>
+
+</div>
+
+<button type="submit">submit</button>
+</body>
+</html>
